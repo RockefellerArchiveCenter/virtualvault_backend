@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.0.3](https://github.com/RockefellerArchiveCenter/virtualvault_backend/compare/v1.0.2...v1.0.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([f72f2a3](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/f72f2a3297486503ed19c95be5a0a74d2e0e42f4))
+* **deps:** Scheduled dependency updates ([f72f2a3](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/f72f2a3297486503ed19c95be5a0a74d2e0e42f4))
+* **deps:** Scheduled dependency updates ([3d7cada](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/3d7cadaf6ef9e35a72672d9f7ed1ad04ece28098))
+* **deps:** Scheduled dependency updates ([3d7cada](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/3d7cadaf6ef9e35a72672d9f7ed1ad04ece28098))
+* **deps:** Scheduled dependency updates ([6b7acfb](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/6b7acfb502417c0e0ebcadc893244e20384e4f4a))
+* regenerate test requirements ([149bfa6](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/149bfa692f1a627f11d15a9726b3b188fd7dba88))
+* rename test directory ([cd02e47](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/cd02e47e193eb194e2db7581b20fc4c69eaf2251))
+* revert pre-commit changes ([4372c23](https://github.com/RockefellerArchiveCenter/virtualvault_backend/commit/4372c23cfe52fe5dd5fcb7b6138564cda1244dfd))
+
 ## [1.0.2](https://github.com/RockefellerArchiveCenter/virtualvault_backend/compare/v1.0.1...v1.0.2) (2026-11-16)
 
 
