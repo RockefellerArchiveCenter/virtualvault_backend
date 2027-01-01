@@ -1,8 +1,8 @@
-anyio==4.16.0
+anyio==4.17.0
     # via elasticsearch
 archivessnake==0.10.1
     # via -r requirements.in
-attrs==26.1.0
+attrs==26.2.0
     # via archivessnake
 boltons==26.2.0
     # via archivessnake
@@ -12,11 +12,11 @@ certifi==2026.11.20
     #   requests
 charset-normalizer==3.5.3
     # via requests
-elastic-transport==9.4.3
+elastic-transport==9.6.2
     # via elasticsearch
-elasticsearch==9.5.1
+elasticsearch==9.6.2
     # via -r requirements.in
-idna==3.20
+idna==3.22
     # via
     #   anyio
     #   requests
@@ -26,13 +26,13 @@ python-dateutil==2.9.0.post0
     # via
     #   -r requirements.in
     #   elasticsearch
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via archivessnake
-rapidfuzz==3.14.6
+rapidfuzz==4.0.1
     # via archivessnake
 requests==2.34.2
     # via archivessnake
-shortuuid==1.0.13
+shortuuid==1.1.0
     # via -r requirements.in
 six==1.17.0
     # via python-dateutil
@@ -46,7 +46,7 @@ typing-extensions==4.16.0
     # via
     #   anyio
     #   elasticsearch
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   elastic-transport
     #   requests
